@@ -1,0 +1,265 @@
+1	Brennen Ashley	Hallsville HS	5A	10	12	348
+2	Steven Livingston	Dallas Science/Engineering Magnet HS	5A	13	12	336
+3	Jeffery Cutshall	CC Flour Bluff HS	5A	29	11	325
+4	Olivia Zuo	CC Flour Bluff HS	5A	29	9	289
+5	Stephen Jin	CC Flour Bluff HS	5A	29	9	284
+6	Kaylee Xu	CC Flour Bluff HS	5A	29	11	282
+7	Chandler Emerine	Hallsville HS	5A	10	10	258
+8	Jonathan Livingston	Dallas Science/Engineering Magnet HS	5A	13	10	244
+9	Alice Liu	CC Flour Bluff HS	5A	29	9	238
+10	Hunter Hines	Hallsville HS	5A	10	11	227
+11	Matthew Howie	Dallas Science/Engineering Magnet HS	5A	13	9	212
+12	Katherine Xu	College Station A&M Consolidated HS	5A	17	9	206
+13	James Hunt	CC Flour Bluff HS	5A	29	9	182
+13	Guy Hudgins	Dallas Science/Engineering Magnet HS	5A	13	10	182
+15	Davin Edwards	CC Flour Bluff HS	5A	29	11	176
+16	Mikiyas Desalegn	Dallas Science/Engineering Magnet HS	5A	13	10	158
+17	Kristner Saludo	Burleson Centennial HS	5A	8	12	152
+18	Lauryn Lane	CC Flour Bluff HS	5A	29	11	144
+19	Ryan Shankar	Leander HS	5A	25	12	138
+20	Hugo Chaires	Sharyland HS	5A	31	11	136
+21	Mia Forconi	CC Flour Bluff HS	5A	29	9	134
+21	Neal Pang	College Station A&M Consolidated HS	5A	17	12	134
+23	Matthew Garcia	CC Flour Bluff HS	5A	29	10	133
+24	Robert Thacker	CC Flour Bluff HS	5A	29	10	129
+25	Napoleon Leang	Pasadena HS	5A	18	11	125
+26	Mackenzie Huang	Cedar Park HS	5A	25	11	119
+27	Nathaniel Bartholomew	Leander Rouse HS	5A	25	12	115
+27	Gianlucca Cordero-Marrero	Dallas Talented and Gifted HS	5A	13	12	115
+27	James Bognot	Lucas Lovejoy HS	5A	9	12	115
+30	Samuel Gu	College Station A&M Consolidated HS	5A	17	9	114
+31	Rasesh Biswas	Dallas Science/Engineering Magnet HS	5A	13	9	112
+32	Edward Yang	College Station A&M Consolidated HS	5A	17	11	109
+32	Emma Davis	Hallsville HS	5A	10	10	109
+34	Ryan Foster	Amarillo Tascosa HS	5A	3	12	107
+35	Charlton Kim	Lucas Lovejoy HS	5A	9	11	104
+36	Zoe Gain	CC Flour Bluff HS	5A	29	9	103
+37	Kailash Ramakrishnan	Dallas Science/Engineering Magnet HS	5A	13	10	100
+38	Hudson Davis	Mt. Belvieu Barbers Hill HS	5A	19	11	99
+39	Santiago Perez-Mora	Prosper Walnut Grove HS	5A	9	10	95
+40	Andrew Lu	College Station A&M Consolidated HS	5A	17	10	88
+41	Sreyash Hossain	Frisco Memorial HS	5A	11	9	85
+42	Ryder Skrabanek	Mt. Belvieu Barbers Hill HS	5A	19	11	84
+43	Shivam Singh	Frisco Memorial HS	5A	11	9	83
+43	Ian Wade	Aledo HS	5A	5	10	83
+45	Parker Siebert	Midlothian HS	5A	15	11	77
+46	Gabe Childress	Mt. Belvieu Barbers Hill HS	5A	19	11	76
+47	Luke Taylor	Kaufman HS	5A	15	11	75
+48	Jaden Kwok	College Station A&M Consolidated HS	5A	17	12	72
+48	Maverick Kelley	Hallsville HS	5A	10	11	72
+50	Tres Kearns	Kaufman HS	5A	15	11	71
+51	Aadi Sharma	Frisco Memorial HS	5A	11	12	70
+51	Irvin Wang	College Station A&M Consolidated HS	5A	17	11	70
+53	Priyanshu Lal	Leander Rouse HS	5A	25	12	66
+54	Gabriel Cantu	Sharyland HS	5A	31	11	65
+55	Savannah Fernsler	Cedar Park HS	5A	25	10	64
+56	Leonardo Nunez	Red Oak HS	5A	14	12	63
+57	Alyse Rankin	Mt. Belvieu Barbers Hill HS	5A	19	10	62
+57	Rishita Vijay	Leander Rouse HS	5A	25	10	62
+59	Jonathan Hernandez	Pasadena HS	5A	18	11	60
+59	Alejandra Gaytan	Pasadena HS	5A	18	11	60
+61	Lilah Gardner	Mt. Belvieu Barbers Hill HS	5A	19	11	59
+61	Minjae Kim	Leander Rouse HS	5A	25	9	59
+63	Landon Doyle	Mt. Belvieu Barbers Hill HS	5A	19	9	58
+64	Justen Mao	Lucas Lovejoy HS	5A	9	12	57
+64	Ali Sanli	Dallas Science/Engineering Magnet HS	5A	13	9	57
+66	Ashvith Gurram	Leander Rouse HS	5A	25	11	56
+66	Jacob Monzingo	Kaufman HS	5A	15	12	56
+66	Hrishi Kotha	Leander Rouse HS	5A	25	12	56
+69	Isabella Galindo Burnett	CC Flour Bluff HS	5A	29	11	55
+69	Kaitlyn Stoker	Kaufman HS	5A	15	11	55
+71	Raymund Lin	Cedar Park HS	5A	25	12	53
+72	Ava Barton	Amarillo Tascosa HS	5A	3	11	52
+73	Jashua Kang	Sharyland HS	5A	31	11	51
+73	Miracle Serworwora	Fort Worth Arlington Heights HS	5A	7	10	51
+75	Asher Childress	Aledo HS	5A	5	12	50
+75	Sreenaath Palaniappan	Leander Rouse HS	5A	25	9	50
+77	Roman Salazar-Rena	Mt. Belvieu Barbers Hill HS	5A	19	11	49
+77	Mauro Galaviz	Lubbock Coronado HS	5A	3	11	49
+79	Aditya Nekkanti	Prosper Walnut Grove HS	5A	9	10	48
+79	Madden Edwards	Lubbock Coronado HS	5A	3	10	48
+81	Melissa Leang	Pasadena HS	5A	18	10	46
+82	Evan Dunin	Hallsville HS	5A	10	11	45
+83	Justin Eagleson	San Antonio Veterans Memorial HS	5A	26	12	43
+84	Corbin Newcomb	Midlothian HS	5A	15	12	42
+85	Sahana Talwar	Fort Worth Paschal HS	5A	7	12	41
+86	Vishvajith Senthil	Prosper Walnut Grove HS	5A	9	10	40
+87	Keren Liu	Dallas Talented and Gifted HS	5A	13	9	39
+87	Martin Bate	Dallas White HS	5A	13	9	39
+87	Aayan Ahmed	Prosper Walnut Grove HS	5A	9	10	39
+87	Michael Asturias	Dallas Science/Engineering Magnet HS	5A	13	10	39
+87	Colin Scroggins	Lubbock Coronado HS	5A	3	10	39
+92	Rylen Crayne	Lubbock Coronado HS	5A	3	10	38
+93	Louis Enrique Parfait	New Caney West Fork HS	5A	18	10	36
+94	Andrew Walsh	Aledo HS	5A	5	10	35
+95	Diego Salas	Amarillo Tascosa HS	5A	3	11	34
+96	Chester Creery	Amarillo Tascosa HS	5A	3	12	33
+96	Diego Ortiz	Dallas Talented and Gifted HS	5A	13	11	33
+96	Billy Quinn	Dallas Science/Engineering Magnet HS	5A	13	9	33
+99	Jayden Loewen	Mount Pleasant HS	5A	10	11	32
+99	I-Hsun Hung	Lufkin HS	5A	10	11	32
+99	Tam Nguyen	Aledo HS	5A	5	10	32
+99	Saayon Mahapatra	Lucas Lovejoy HS	5A	9	11	32
+99	Kaitlyn Roberts	Pasadena HS	5A	18	11	32
+104	Carson Bell	Mount Pleasant HS	5A	10	11	31
+105	Madelyn Queen	Aledo HS	5A	5	12	30
+106	Daniel Roman	Port Arthur Memorial HS	5A	19	11	28
+107	Daniel Singleterry	Port Arthur Memorial HS	5A	19	12	27
+107	Emmalyn Sweetser	Azle HS	5A	5	9	27
+107	Jayden Shin	Dallas Science/Engineering Magnet HS	5A	13	9	27
+110	Zavian Loewen	Mount Pleasant HS	5A	10	10	26
+110	Vedant Shukla	Prosper Walnut Grove HS	5A	9	9	26
+112	Josiah Jones	Midlothian HS	5A	15	11	25
+113	Aryhanna Simien	Port Arthur Memorial HS	5A	19	11	24
+113	Manuel Balderas	Sharyland HS	5A	31	9	24
+113	Cristel McIntyre	Sharyland HS	5A	31	10	24
+116	Justin Lim	Sharyland HS	5A	31	10	23
+116	Harrison Shapley	Dallas White HS	5A	13	12	23
+116	Caleb Hobbs	Midlothian HS	5A	15	9	23
+116	Gulara Allahverdi	Dallas Talented and Gifted HS	5A	13	10	23
+120	Paul Tran	Amarillo Palo Duro HS	5A	3	11	22
+121	Jo en Hua	Leander Rouse HS	5A	25	11	20
+122	Jasani Keal	Port Arthur Memorial HS	5A	19	12	19
+122	Alexis Zepeda	Port Arthur Memorial HS	5A	19	11	19
+122	Evie Whisenhunt	Mount Pleasant HS	5A	10	10	19
+122	Jacob Savariego	Dallas Hillcrest HS	5A	13	12	19
+126	Andrea Ochoa	Port Arthur Memorial HS	5A	19	11	18
+127	Athziri Rodriguez	Port Arthur Memorial HS	5A	19	10	17
+127	Gavan Brown	Port Arthur Memorial HS	5A	19	11	17
+127	Shreerakshaba Saravana	Frisco Memorial HS	5A	11	9	17
+127	Rudraksh Tyagi	San Antonio Wagner HS	5A	26	12	17
+127	Daniel Ortiz	Dallas Science/Engineering Magnet HS	5A	13	9	17
+132	Fabian Murillo Silva	Port Arthur Memorial HS	5A	19	11	16
+133	Eve Gutierrez	Ennis HS	5A	15	11	14
+133	Dayami Hernandez	Midlothian HS	5A	15	11	14
+133	Katherine Reyes Paez	Port Arthur Memorial HS	5A	19	12	14
+133	Marcos Gaytan	Pasadena HS	5A	18	9	14
+133	Edward Chun	San Antonio Wagner HS	5A	26	12	14
+138	Mokshaniketh Dhulipalla	Cedar Park HS	5A	25	9	13
+139	Sabdy Gutierrez Flores	Port Arthur Memorial HS	5A	19	12	12
+139	Daniel Patrick	Aledo HS	5A	5	12	12
+139	Amanda Backlund	Midlothian HS	5A	15	11	12
+142	Mara Byars	Midlothian HS	5A	15	11	11
+142	Logan Kwok	College Station A&M Consolidated HS	5A	17	9	11
+142	Leah Bobin	Frisco Memorial HS	5A	11	9	11
+142	Erick Bernardi	Mount Pleasant HS	5A	10	11	11
+142	Eric Duff	San Antonio Veterans Memorial HS	5A	26	9	11
+147	Bailey Stone	Granbury HS	5A	5	10	10
+147	Elena Franco	Corpus Christi King HS	5A	29	12	10
+147	Logan Steward	Aledo HS	5A	5	10	10
+150	Noah Covarrubias	Midlothian HS	5A	15	11	9
+150	Ian Namkung	Belton HS	5A	16	9	9
+150	Christian Fierro	Dallas Hillcrest HS	5A	13	11	9
+153	Nidia Vital	Port Arthur Memorial HS	5A	19	11	8
+153	April Martinez	Ennis HS	5A	15	11	8
+153	George Lamb	Amarillo Tascosa HS	5A	3	9	8
+153	Justin Nadin	Azle HS	5A	5	10	8
+153	Cannon Milstead	Azle HS	5A	5	11	8
+153	Octavio Gamez	Dallas Talented and Gifted HS	5A	13	10	8
+153	Maren Shiffer	Midlothian HS	5A	15	11	8
+153	Cecilia Azua	Corpus Christi King HS	5A	29	11	8
+153	Advik Singh	Leander Rouse HS	5A	25	11	8
+153	Ricardo Varela Magallanes	Amarillo Palo Duro HS	5A	3	10	8
+163	Christian Carpenter	Lubbock Monterey HS	5A	3	9	7
+163	Natalia Flores	Sharyland HS	5A	31	11	7
+165	Kambon Persaud	Dallas Science/Engineering Magnet HS	5A	13	9	6
+165	Sammy Soe	Amarillo Palo Duro HS	5A	3	10	6
+165	Andrew Lamping	Lucas Lovejoy HS	5A	9	12	6
+168	Helen Cuadros	Dallas Talented and Gifted HS	5A	13	11	5
+168	Devansh Thakur	Frisco Memorial HS	5A	11	9	5
+168	Mason Ward	Granbury HS	5A	5	11	5
+168	Joel Lomas	Dallas Talented and Gifted HS	5A	13	11	5
+168	Aven Tye	Dallas Talented and Gifted HS	5A	13	10	5
+168	Hayden Herndon	New Caney West Fork HS	5A	18	12	5
+174	Lillian Escamilla	Belton HS	5A	16	10	4
+174	Alexia Castellanos	Port Arthur Memorial HS	5A	19	11	4
+174	Nicholas Baysinger	Granbury HS	5A	5	10	4
+177	Maritza Estrada	Mount Pleasant HS	5A	10	11	3
+177	Adrian Ayala	Mount Pleasant HS	5A	10	10	3
+177	Marian Dominguez	Plainview HS	5A	3	12	3
+177	Duaa Hassan	Dallas Hillcrest HS	5A	13	12	3
+181	Camden Clemmons	Midlothian HS	5A	15	11	2
+181	Shaxbozjon Boboraimov	Plainview HS	5A	3	11	2
+181	Monzerrat Valle	Mt. Belvieu Barbers Hill HS	5A	19	10	2
+184	Estrella Campos	Dallas White HS	5A	13	11	1
+184	April Martinez	Dallas White HS	5A	13	12	1
+184	Gabriel Castanon	Mount Pleasant HS	5A	10	10	1
+184	Keith Lee	Pasadena HS	5A	18	9	1
+184	Mayela Olivencia	Sharyland HS	5A	31	9	1
+184	Isabella Gonzalez	Abilene Cooper HS	5A	4	11	1
+190	Carson Burrow	Midlothian HS	5A	15	11	0
+190	Eliu Zenteno	Fort Worth Arlington Heights HS	5A	7	10	0
+190	Ellie Faber	Midlothian HS	5A	15	12	0
+193	Brayden Ojeda	Midlothian HS	5A	15	12	-1
+193	Leia Beckett	Midlothian HS	5A	15	12	-1
+193	Lena Kempken	Midlothian HS	5A	15	11	-1
+193	Lena	Midlothian HS	5A	15	9	-1
+193	Jayanna Rueda	Red Oak HS	5A	14	9	-1
+193	Christian Mercado Ortiz	Amarillo Palo Duro HS	5A	3	10	-1
+193	Yeriel Cho	Sharyland HS	5A	31	9	-1
+200	Aarav Yadav	Leander Rouse HS	5A	25	12	-2
+200	Jaziel Ramirez	Amarillo Palo Duro HS	5A	3	10	-2
+200	Ben Elizonto	New Caney West Fork HS	5A	18	9	-2
+203	Aden Arredondo Dublon	Port Arthur Memorial HS	5A	19	11	-6
+204	Jayden Adame	Mount Pleasant HS	5A	10	10	-7
+204	Ivan Martinez	Mount Pleasant HS	5A	10	10	-7
+204	Ashton Shurtleff	San Antonio Veterans Memorial HS	5A	26	12	-7
+204	Abril Rodriguez Rivas	Amarillo Palo Duro HS	5A	3	11	-7
+204	Jackson Warren	New Caney West Fork HS	5A	18	11	-7
+204	Brandon Pastor	Dallas Hillcrest HS	5A	13	10	-7
+210	Samarth Kothakanti	Frisco Memorial HS	5A	11	9	-8
+210	Dima Ismaael	Amarillo Tascosa HS	5A	3	11	-8
+212	Huiyeon Kim	Leander Rouse HS	5A	25	11	-9
+212	Elena Gil	Fort Worth Paschal HS	5A	7	11	-9
+212	Sandi Gabriel Xirum	Amarillo Palo Duro HS	5A	3	11	-9
+212	Alex Shim	Sharyland HS	5A	31	9	-9
+212	Bentley Olibas-Yanez	Lubbock Coronado HS	5A	3	11	-9
+217	Sarah Hernandez	Plainview HS	5A	3	12	-10
+217	Josh McQueary	Red Oak HS	5A	14	9	-10
+217	Fareeda Shaikh	New Caney West Fork HS	5A	18	11	-10
+217	Mikiyas Eskinder	Dallas Hillcrest HS	5A	13	10	-10
+221	Ananya Sekar	Prosper Walnut Grove HS	5A	9	10	-12
+222	Areli Castanon	Mount Pleasant HS	5A	10	11	-13
+222	Charlotte Lamb	Amarillo Tascosa HS	5A	3	10	-13
+224	Kaden Roberts	Red Oak HS	5A	14	10	-14
+224	Jaya Sivpuram	Frisco Memorial HS	5A	11	9	-14
+224	Nyia Tran	Amarillo Palo Duro HS	5A	3	11	-14
+227	Morales, Anthony	Dallas Adamson HS	5A	13	12	-15
+228	Jack Jeter	Midlothian HS	5A	15	12	-16
+228	Khloe Solis	Azle HS	5A	5	10	-16
+228	Dayra Santos Leon	Dallas Hillcrest HS	5A	13	9	-16
+231	Shr Thein	Amarillo Palo Duro HS	5A	3	11	-18
+231	Aldo Nevarez	Amarillo Palo Duro HS	5A	3	11	-18
+231	Landen Sutton	New Caney West Fork HS	5A	18	10	-18
+234	Montelongo, Alyssandra	Dallas Adamson HS	5A	13	11	-19
+234	Jonas Jiminez	San Antonio Veterans Memorial HS	5A	26	10	-19
+234	Tha Cung	Dallas Hillcrest HS	5A	13	10	-19
+237	Tyler DeAlmeida	New Caney West Fork HS	5A	18	10	-21
+238	Cristian Rodriguez	Dallas Talented and Gifted HS	5A	13	10	-22
+238	Juanita Contreras	Dallas Talented and Gifted HS	5A	13	9	-22
+238	Elizabeth Rodriguez Rivas	Amarillo Palo Duro HS	5A	3	11	-22
+241	Aiyanna Brumfield	Mount Pleasant HS	5A	10	12	-26
+241	Audra Warren	Midlothian HS	5A	15	12	-26
+243	Aamna Manscor	Corpus Christi Veterans Memorial HS	5A	29	10	-28
+243	Jose Moncayo	Amarillo Palo Duro HS	5A	3	11	-28
+243	Om Patel	New Caney West Fork HS	5A	18	9	-28
+246	Tanishka Sinha	Corpus Christi Veterans Memorial HS	5A	29	10	-29
+246	Hannah Hobbs	Midlothian HS	5A	15	11	-29
+246	Bryson Hernandez	Lubbock Monterey HS	5A	3	10	-29
+249	Mavin Tyler	Red Oak HS	5A	14	11	-30
+250	Madison Edwards	Red Oak HS	5A	14	9	-31
+251	Jaivon Rudison	Dallas White HS	5A	13	11	-35
+252	David Kim	Corpus Christi Veterans Memorial HS	5A	29	9	-37
+253	Nilani Ravikumar	Frisco Memorial HS	5A	11	10	-39
+254	Lucas Jimenez	Corpus Christi Veterans Memorial HS	5A	29	11	-46
+255	alejandro reyes	Dallas Talented and Gifted HS	5A	13	10	-51
+256	Sienna Traube	Leander Rouse HS	5A	25	10	-59
+257	Haya Alshuwaili	Amarillo Tascosa HS	5A	3	10	-64
+258	Nethra Vinoth	Frisco Memorial HS	5A	11	11	-69
+259	Matthew Holt	Amarillo Palo Duro HS	5A	3	11	-78
+260	Alex O'Malley	Fort Worth Paschal HS	5A	7	10	-139
+261	Lucas Edmonds	Abilene Cooper HS	5A	4	11	-144
+262	Jordan Turrieta	Abilene Cooper HS	5A	4	11	-194
+263	Lacie Whitehead	Red Oak HS	5A	14	10	-197
+264	Pranav Ramayanam	Frisco Memorial HS	5A	11	10	-205
+265	Leslie Funez Castillo	Red Oak HS	5A	14	10	-215
